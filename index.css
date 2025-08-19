@@ -1,0 +1,696 @@
+body{
+    padding: 0px;
+    margin: 0;
+    background-color: #000000;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+}
+
+
+   
+    
+    
+    
+  
+#me,#contact{
+        padding: 50px 20px;
+        margin: 90px;
+        color: rgba(255,255,255,0.24);/*50%transparent */
+        background-color: #f8f2f2;
+        color:black;
+    
+
+
+    }*/
+    
+    #me{
+        margin-top: 150px;
+    } 
+     
+#skill{
+    padding: 20px;
+   background-color: antiquewhite;
+    color: black;
+    margin-left: 85px;
+    margin-right: 85px;
+    font-family: cursive;
+    font-size: 20px;
+    padding-bottom: 5px;
+}
+#me{
+    background-color: black;
+    color:white;
+    font-family: cursive;
+    font-size: 20px;
+}
+#contact{
+    font-family: cursive;
+    font-size: 20px;
+}
+
+#contact h2{
+    text-align: center;
+}
+
+   
+    
+    .navbar{
+        background-color: black;
+        color: white;
+        padding: 4px;
+        top: 0%;
+        left: 0%;
+        right: 0%;
+        position: fixed;
+        display: flex;
+    }
+    ul{
+        display: inline-block;
+        list-style: none;
+        justify-content: center;
+        text-align: center;
+        display: flex;
+    }
+    ul li{
+        padding: 10px;
+        
+        
+        
+        
+        
+
+        
+    }
+    ul li:hover{
+        border-bottom: 3px solid transparent;
+        border-color:#f8f2f2;
+        transition: 1s;
+        
+        
+    }
+    ul{
+        text-overflow: left;
+
+    }
+    li{
+        text-align: center;
+        justify-content: center;
+        display: flex;
+        margin-left: 5rem;
+        font-size: 22px;
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        margin-top: 2px;
+    }
+.portfolio{
+    font-size: 4rem;
+    text-align: left;
+    font-family: 'Courier New', Courier, monospace;
+}
+#me{
+   /* padding: 50px 20px;*/
+    margin: 90px;
+    color: rgba(255,255,255,0.5);/*50%transparent */
+    background-color: black;
+    color: white;
+    margin-top: 150px;
+    padding-right: 50px;
+
+
+}
+
+#pic{
+    margin-top: 40px;
+    padding: 300px ;
+    background-color: aqua;
+    margin-left: 280px;
+    margin-right: 10px;
+    border-radius: 12800rem;
+}
+.pic :hover{
+   
+   border-color: darkmagenta;
+    border: 1 rem solid white;
+    box-shadow: 
+    0 0 1rem #f8f2f2,
+    inset 0 0 1rem #fff,
+    0 0 2rem red,
+    inset 0 0 2rem red,
+    0 0 4 rem red,
+    inset 0 0 4rem red;
+    
+}
+#contact{
+    margin-top: 35%;
+}
+.center,.front-face,.contents,.back-face{
+    position: absolute;
+}
+.center{
+    top:220%;
+    margin-left: 15%;
+    transform: translate(-50%, -50%);
+    height: 400px;
+    width: 290px;
+    transform-style: preserve-3d;
+    perspective: 1000px;
+
+
+}
+.center:hover > .back-face{
+    transform: rotateY('angle');
+}
+.center:hover > .front-face{
+    transform: rotateY(180'angle');
+}
+.front-face,.back-face{
+    height:100%;
+    width: 100%;
+    text-align: center;
+    background: url(html3.jpg);
+    background-size: cover;
+    background-position: center;
+    backface-visibility: hidden;
+    transition: 1s;
+
+}
+.contents{
+    left: 0%;
+    top: 50%;
+    width: 100%;
+    perspective: 100px;
+    transform: translateY(-50%) translateZ(60px);
+
+}
+.front p{
+color: #fff;
+font-size: 23px;
+margin-bottom: 5px;
+
+}
+.front span{
+    color: #fff;
+    font-size: 23px;
+
+
+}
+.front p:after{
+    content:'';
+    display: block;
+    left: 0;
+    right: 0;
+    height: 2px;
+    width: 100%;
+    background: #fff;
+    margin: 0 auto;
+    margin-top: 10px;
+
+}
+.back-face{
+    transform: rotateY(180deg);
+    background: linear-gradient(45deg,#043348 0%,#043348 100%);
+}
+.back{
+    color: #fff;
+}
+.back h2{
+    font-size: 25px;
+    padding-bottom: 5px;
+}
+.pic{
+    background: url(img.png);
+    background-size: 100%;
+    background-repeat: no-repeat;
+}
+.design.circle{
+    aspect-ratio: 1;
+    position: absolute;
+    border-radius: 50%;
+
+
+}
+.circle:nth-child(1){
+    background: red;
+    width: 38rem;
+
+}
+.circle:nth-child(2){
+
+    background: white;
+    width: 30rem;
+}
+#pic{
+    background-image: url(img.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+}
+#pic ,.pic{
+    border: .1rem white;
+    box-shadow: 0 0 1rem #fff,
+    inset 0 0 1rem #fff,
+    0 0 2rem #3877ff,
+    inset 0 0 2rem #3877ff,
+    0 0 4rem #3877ff,
+    inset 0 0 4rem #3877ff
+    ;
+    
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #000;
+    color: #fff;
+    padding: 20px;
+}
+
+.content-section {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    margin-top: 8%;
+}
+
+.card {
+    background-color: black;
+    padding: 12px;
+    border-radius: 8px;
+    width: 800px;
+    box-shadow:0 4px 8px rgba(0, 0, 0, 0.2);
+    margin-right: 20px;
+}
+
+.card-text {
+    font-size: 28px;
+    line-height: 1.5;
+    color: #ccc;
+}
+
+.text-section {
+    max-width: 600px;
+    padding: 20px;
+}
+
+h1 {
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+p {
+    color: #ddd;
+    font-size: 16px;
+}
+
+.card {
+    background-color:black;
+    padding: 20px;
+    border-radius: 8px;
+    width: 500px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.card-text {
+    font-size: 28px;
+    line-height: 1.5;
+    color: #ccc;
+}
+.left-container {
+    display: flex;
+    justify-content: flex-start;
+    
+    align-items: center; 
+}
+
+.content-section {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+
+}
+
+.card {
+    background-color:black;
+    padding: 20px;
+    border-radius: 8px;
+    width: 500px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.card-text {
+    font-size: 28px;
+    line-height: 1.5;
+    color: #ccc;
+}
+.card-text span{
+    font-size: 58px;
+    font-family: cursive;
+    font-weight: lighter;
+
+}
+.card-text h2{
+    font-family: cursive;
+    font-size: 48px;
+    font-weight: lighter;
+}
+.card-text span{
+    font-family: cursive;
+    font-size: 55px;
+    font-weight: lighter;
+}
+.content h2{
+    text-align: center;
+    font-size: 32px;
+    font-family: cursive;
+    font-weight: lighter;
+    color: white;
+}
+#me p{
+    font-size: 36px;
+    justify-content: center;
+    text-align: center;
+    
+}
+#me h2{
+    font-size: 42px;
+    justify-content: center;
+    font-family: cursive;
+    text-align: center;
+    
+}
+.card-text p{
+font-family: cursive;
+font-size: 36px;
+}
+.card-text span{
+    font-family: cursive;
+    font-weight: bold;
+    font-size: 39px;
+
+}
+
+
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+
+.skill-card {
+    background-color: #ffffff;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    width: 250px;
+    height: 250px;
+    display: flex;
+    flex-direction: column; 
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skill-card h2 {
+    font-size: 1.8rem;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.skill-card p {
+    font-size: 1rem;
+    color: #666;
+    line-height: 1.4;
+    margin-top: 10px;
+}
+
+
+.skill-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+
+@media (max-width: 600px) {
+    .skills-container {
+        flex-direction: column;
+    }
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: black;  
+    color: #fff;  
+    line-height: 1.6;
+}
+
+
+.signup-section {
+    height: 100vh;  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: black;  
+    color: white;
+    text-align: center;
+}
+
+
+.signup-container {
+    background: rgba(255, 255, 255, 0.1);  
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    width: 80%;  
+    max-width: 600px;  
+}
+
+
+.signup-container h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #fff;  
+}
+
+
+.signup-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+    color: #fff;  
+}
+
+.form-group input {
+    padding: 12px;
+    font-size: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    outline: none;
+    margin-bottom: 10px;
+    background-color: #333;  
+    color: #fff;  
+}
+
+.form-group input:focus {
+    border-color: #2575fc; 
+}
+
+
+.submit-btn {
+    padding: 12px 20px;
+    background-color: #2575fc;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+    background-color: #6a11cb;  
+}
+
+
+@media (max-width: 768px) {
+    .signup-container {
+        padding: 30px 20px;
+        width: 90%;  
+    }
+
+    .signup-container h2 {
+        font-size: 2rem;
+    }
+
+    .form-group input {
+        font-size: 0.9rem;
+    }
+
+    .submit-btn {
+        font-size: 1rem;
+    }
+}
+#project-section{
+    padding: 29rem;
+    margin: 15rem;
+}
+.section-title{
+    margin: 5rem;
+    text-align: center;
+    font-size: 3rem;
+    font-weight: 500;
+}
+.project-title{
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 500;
+    
+  }
+  .project-description
+  {
+    text-align: justify;
+    font-size: 1.5rem;
+    font-weight: 500;
+    
+  }
+  .project-subtitle{
+    text-align: left;
+    font-size:19px;
+    font-weight: 500;
+    
+    
+  }
+  .x li{
+    margin-left: auto;
+    margin-right: auto;
+  }
+ 
+
+.m{
+    text-align: center;
+    margin: 5px;
+    font-size: 20px;
+    margin-bottom: 4rem;
+    
+}
+.logo{
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 7rem;
+}
+.logo i:hover{
+    color: #2575fc;
+    transition: 1s;
+}
+.a ul{
+    position: sticky;
+    top: 0%;
+}
+.a href
+{
+    color: wheat;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+.cards{
+    width: 30%;
+    padding-top: 3%;
+    padding-left: 8%;
+  
+    
+}
+.image img{
+    width: 100%;
+}
+.title{
+    text-align: center;
+}
+.des{
+    text-align: center;
+    text-align: justify;
+}
+.title span{
+    font-size: medium;
+    font-weight: bold;
+    color: #ccc;
+}
+
+/* 2nd card*/
+.cards1{
+    width: 30%;
+    padding-top: 3%;
+    padding-left: 8%;
+    margin-left: 1%;
+   
+    
+}
+.image img{
+    width: 100%;
+}
+.title1{
+    text-align: center;
+}
+.des1{
+    text-align: center;
+    text-align: justify;
+}
+.title1 span{
+    font-size: medium;
+    font-weight: bold;
+    color: #ccc;
+}
+.main{
+    display: flex;
+}
+/* 3rd card*/
+.cards2{
+    width: 30%;
+    padding-top: 3%;
+    padding-left: 8%;
+    margin-left: 1%;
+   
+    
+}
+.image img{
+    width: 100%;
+}
+.title2{
+    text-align: center;
+}
+.des2{
+    text-align: center;
+    text-align: justify;
+}
+.title2 span{
+    font-size: medium;
+    font-weight: bold;
+    color: #ccc;
+}
+.pro{
+    text-align: center;
+    margin: 5px;
+    font-size: 20px;
+    margin-bottom: 4rem;
+    margin-top: 3rem;
+    
+}
